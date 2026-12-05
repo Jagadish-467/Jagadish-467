@@ -1,163 +1,137 @@
-# JAGADISH KUMAR
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,50:9d7cd8,100:2ac3de&height=210&section=header&text=Jagadish%20Kumar&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=CS%20Undergrad%20%C2%B7%20Full-Stack%20Systems%20%C2%B7%20AI%2FML%20%C2%B7%20Quantum%20Computing&descSize=16&descAlignY=60&animation=fadeIn" width="100%" />
+</div>
 
-**Computer Science Undergraduate · Software Development · AI/ML · Quantum Computing**
+<div align="center">
+  <a href="https://readme-typing-svg.demolab.com">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=700&lines=Building+real-time+3D+web+apps+%26+distributed+systems;Exploring+Quantum+Computing+%26+Hybrid+AI%2FML;Computer+Science+Undergraduate+%C2%B7+Class+of+2028" alt="Typing SVG" />
+  </a>
+</div>
 
-I enjoy building software, exploring different areas of computer science, and working across technologies to solve engineering problems.
+<br/>
 
-My interests span software engineering, artificial intelligence, quantum computing, distributed systems, mobile development, and interactive applications.
-
-[Portfolio](https://jagadish467.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/ponnada-jagadish-kumar/) · [GitHub](https://github.com/Jagadish-467) · [LeetCode](https://leetcode.com/u/__Jagadish__/)
-
----
-
-## ABOUT
-
-I'm a Computer Science undergraduate graduating in 2028, interested in understanding how software systems work and building practical solutions.
-
-- Explore different areas of computer science through hands-on projects.
-- Build web applications, Android applications, and interactive software.
-- Work with multiple programming languages and adapt to new technologies as project requirements evolve.
-- Enjoy exploring system architecture, application logic, algorithms, and implementation.
-
-I value practical engineering, continuous learning, and building things that actually work.
+<div align="center">
+  <a href="https://jagadish467.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-7aa2f7?style=for-the-badge&logo=netlify&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/ponnada-jagadish-kumar/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://leetcode.com/u/__Jagadish__/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+  <a href="mailto:jagadish.kumar.ponnada@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</div>
 
 ---
 
-## TECHNICAL SKILLS
+### About Me
 
-**Programming Languages**
+I'm a **Computer Science undergraduate (Class of 2028)** focused on understanding how systems work from first principles and building software that ships.
 
-Python · C · C++ · Java · JavaScript · TypeScript
-
-**Web Development**
-
-React · Next.js · Node.js · Express · HTML · CSS · Tailwind CSS
-
-**Mobile Development**
-
-Android Application Development · Android SDK
-
-**Backend Development**
-
-FastAPI · REST APIs · WebSockets
-
-**Databases**
-
-SQLite · PostgreSQL
-
-**AI / Machine Learning / Quantum Computing**
-
-NumPy · Pandas · Scikit-learn · TensorFlow · Qiskit · Qiskit Machine Learning
-
-**Real-Time & Interactive Development**
-
-Three.js · WebRTC · MQTT
-
-**Development Tools**
-
-Git · GitHub · Linux
+- **Building across the stack:** real-time 3D web experiences, Android apps, backend APIs, and distributed/networking tools.
+- **Research & experimentation:** Quantum Computing (Qiskit, DQC compilation), Quantum-Classical ML, and algorithm design.
+- **Mindset:** *Build with curiosity. Engineer with purpose.*
 
 ---
 
-## PROJECTS
+### Tech Stack
 
-### 01 — STORMBREAK
+#### Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 
-**Real-Time 3D Elemental Arena Combat**
+#### Web, Mobile & Real-Time
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white)
 
-A multiplayer 3D isometric arena combat game supporting 2–8 players. Players can host matches on desktop, connect smartphones as controllers, and join matches remotely.
-
-- Built using Three.js, React 19, and TypeScript.
-- QR-based smartphone pairing and touch controls.
-- Hybrid WebRTC peer-to-peer and MQTT-over-WebSocket multiplayer transport.
-- Multiple elemental abilities, weapons, combat modes, and custom 3D arenas.
-- Real-time multiplayer views for remote desktop players.
-- Procedural audio, combat effects, and AI opponents.
-
-**Technologies:** React · TypeScript · Three.js · WebRTC · MQTT · Node.js · Express
-
-[Play STORMBREAK](https://elementals-five.vercel.app/)
-
-### 02 — OnLAN
-
-**Self-Hosted LAN Messaging Platform**
-
-A private messaging platform focused on communication across local networks, with an architecture designed to support connectivity beyond the local network.
-
-- Self-hosted messaging architecture.
-- End-to-end encrypted communication.
-- Direct and group messaging.
-- File sharing and real-time communication.
-- OffLAN remote connectivity concept.
-
-**Focus:** Application Development · Networking · Encryption · Real-Time Communication
-
-### 03 — QLASSIFY
-
-**Quantum-Classical Machine Learning Benchmarking**
-
-A framework exploring the comparison of classical and quantum machine learning approaches for classification tasks.
-
-- Classical SVM and Quantum SVM experimentation.
-- Hybrid quantum-classical machine learning approaches.
-- Tabular dataset preprocessing and model evaluation.
-- Comparative benchmarking and experiment reporting.
-- Exploring reproducible experiment workflows and orchestration.
-
-**Technologies:** Python · Scikit-learn · Qiskit · Quantum Machine Learning
-
-### 04 — DQC Compiler
-
-**Experimental Quantum Compiler Project**
-
-An exploration of compiler design and the intersection of classical compilation and quantum computing.
-
-- Exploring compiler concepts and program representation.
-- Studying the relationship between classical compilation and quantum computing.
-- Experimenting with ideas around quantum program compilation.
-
-**Focus:** Compiler Design · Quantum Computing
+#### AI / ML, Quantum & Data
+![Qiskit](https://img.shields.io/badge/Qiskit-6929C4?style=for-the-badge&logo=qiskit&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
 ---
 
-## CODING & PROBLEM SOLVING
+### Featured Projects
 
-**LeetCode**
-
-Practising data structures, algorithms, and problem-solving techniques while strengthening programming fundamentals.
-
-[Visit my LeetCode profile](https://leetcode.com/u/__Jagadish__/)
-
-**GitHub**
-
-Explore my repositories, experiments, and ongoing development work.
-
-[Visit my GitHub profile](https://github.com/Jagadish-467)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>01 — STORMBREAK</h3>
+      <p><b>Real-Time 3D Elemental Arena Combat</b></p>
+      <p>Multiplayer 3D isometric arena combat (2–8 players) with desktop hosting, QR-based smartphone controllers, hybrid WebRTC P2P + MQTT-over-WebSocket transport, procedural audio, and AI opponents.</p>
+      <p><code>React 19</code> <code>TypeScript</code> <code>Three.js</code> <code>WebRTC</code> <code>MQTT</code> <code>Node.js</code></p>
+      <a href="https://elementals-five.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-2ac3de?style=flat-square&logo=vercel&logoColor=white" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>02 — DQC Compiler</h3>
+      <p><b>Distributed Quantum Computing Compiler & Visualizer</b></p>
+      <p>Topology-aware quantum circuit compiler & visualizer for Distributed Quantum Computing (4×16 QPU ring), minimizing EPR entanglement, latency makespan, and deadlocks.</p>
+      <p><code>Python</code> <code>Quantum Computing</code> <code>Compiler Design</code> <code>QPU Routing</code></p>
+      <a href="https://github.com/Jagadish-467/DQC_COMPILER"><img src="https://img.shields.io/badge/View_Repo-7aa2f7?style=flat-square&logo=github&logoColor=white" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>03 — Kinetic Studio (Website Animations)</h3>
+      <p><b>Interactive Web Animations & 3D Physics</b></p>
+      <p>9 self-contained interactive web animations, 3D physics experiments, parallax sliders, and UI components bundled with a live showcase picker.</p>
+      <p><code>TypeScript</code> <code>3D Physics</code> <code>Interactive UI</code></p>
+      <a href="https://github.com/Jagadish-467/Website-Animations"><img src="https://img.shields.io/badge/View_Repo-7aa2f7?style=flat-square&logo=github&logoColor=white" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>04 — QLASSIFY</h3>
+      <p><b>Quantum-Classical ML Benchmarking</b></p>
+      <p>Comparative benchmarking framework evaluating Classical SVM vs. Quantum SVM and hybrid quantum-classical models on tabular datasets with reproducible workflows.</p>
+      <p><code>Python</code> <code>Qiskit</code> <code>Scikit-learn</code> <code>QML</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>05 — OnLAN</h3>
+      <p><b>Self-Hosted Encrypted LAN Messaging</b></p>
+      <p>Private messaging platform for local networks with end-to-end encrypted direct/group chat, file sharing, and OffLAN remote connectivity architecture.</p>
+      <p><code>Networking</code> <code>E2EE</code> <code>Real-Time Messaging</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>06 — Website Templates</h3>
+      <p><b>Interactive Web & 3D UI Templates</b></p>
+      <p>A growing collection of self-contained interactive web and 3D UI templates — each packaged with clean source code, live preview, and documentation.</p>
+      <p><code>TypeScript</code> <code>3D UI</code> <code>Frontend</code></p>
+      <a href="https://github.com/Jagadish-467/Website-Templates"><img src="https://img.shields.io/badge/View_Repo-7aa2f7?style=flat-square&logo=github&logoColor=white" /></a>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## CURRENT INTERESTS
+### GitHub & Problem-Solving Analytics
 
-- Software engineering and application development
-- Android and mobile application development
-- Artificial intelligence and machine learning
-- Quantum computing and hybrid systems
-- Distributed systems and networking
-- Compiler design and computer architecture
-- Open-source development
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jagadish-467&theme=tokyonight" width="95%" />
+</div>
 
----
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Jagadish-467&theme=tokyonight" height="175" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Jagadish-467&theme=tokyonight" height="175" />
+</div>
 
-## LET'S CONNECT
-
-Interested in collaborating on engineering projects, exploring new technologies, and building useful software.
-
-- **Portfolio:** [jagadish467.netlify.app](https://jagadish467.netlify.app/)
-- **LinkedIn:** [ponnada-jagadish-kumar](https://www.linkedin.com/in/ponnada-jagadish-kumar/)
-- **GitHub:** [Jagadish-467](https://github.com/Jagadish-467)
-- **LeetCode:** [__Jagadish__](https://leetcode.com/u/__Jagadish__/)
-- **Email:** [jagadish.kumar.ponnada@gmail.com](mailto:jagadish.kumar.ponnada@gmail.com)
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Jagadish-467&theme=tokyonight&hide_border=true" height="175" />
+  <img src="https://leetcard.jacoblin.cool/__Jagadish__?theme=tokyonight&font=Fira%20Code&ext=heatmap" height="175" />
+</div>
 
 ---
 
-*BUILD WITH CURIOSITY. ENGINEER WITH PURPOSE.*
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,50:9d7cd8,100:2ac3de&height=100&section=footer" width="100%" />
+</div>
