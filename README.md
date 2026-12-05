@@ -62,14 +62,14 @@ philosophy: "Build with curiosity. Engineer with purpose."
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Jagadish-467/Website-Animations">
-        <img src="./assets/kinetic-studio.jpg" width="100%" alt="Kinetic Studio" />
+      <a href="https://github.com/Jagadish-467/Website-Templates">
+        <img src="./assets/website-templates.jpg" width="100%" alt="Website Templates" />
       </a>
-      <h3>03 · Kinetic Studio</h3>
-      <p><b>Interactive Web Animations & 3D Physics</b></p>
-      <p>9 self-contained interactive web animations, 3D physics experiments, parallax sliders, and UI components bundled with a live showcase picker.</p>
-      <p><code>TypeScript</code> <code>3D Physics</code> <code>Interactive UI</code></p>
-      <a href="https://github.com/Jagadish-467/Website-Animations"><img src="https://img.shields.io/badge/View_Repo-7aa2f7?style=flat-square&logo=github&logoColor=white" /></a>
+      <h3>03 · Website Templates</h3>
+      <p><b>Interactive Web & 3D UI Templates</b></p>
+      <p>A growing collection of self-contained interactive web and 3D UI templates — each packaged with clean source code, live preview, and documentation.</p>
+      <p><code>TypeScript</code> <code>3D UI</code> <code>Frontend</code></p>
+      <a href="https://github.com/Jagadish-467/Website-Templates"><img src="https://img.shields.io/badge/View_Repo-7aa2f7?style=flat-square&logo=github&logoColor=white" /></a>
     </td>
     <td width="50%" valign="top">
       <img src="./assets/qlassify.jpg" width="100%" alt="QLASSIFY" />
@@ -88,14 +88,14 @@ philosophy: "Build with curiosity. Engineer with purpose."
       <p><code>Networking</code> <code>E2EE</code> <code>Real-Time Messaging</code></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Jagadish-467/Website-Templates">
-        <img src="./assets/website-templates.jpg" width="100%" alt="Website Templates" />
+      <a href="https://github.com/Jagadish-467/Website-Animations">
+        <img src="./assets/kinetic-studio.jpg" width="100%" alt="Kinetic Studio" />
       </a>
-      <h3>06 · Website Templates</h3>
-      <p><b>Interactive Web & 3D UI Templates</b></p>
-      <p>A growing collection of self-contained interactive web and 3D UI templates — each packaged with clean source code, live preview, and documentation.</p>
-      <p><code>TypeScript</code> <code>3D UI</code> <code>Frontend</code></p>
-      <a href="https://github.com/Jagadish-467/Website-Templates"><img src="https://img.shields.io/badge/View_Repo-7aa2f7?style=flat-square&logo=github&logoColor=white" /></a>
+      <h3>06 · Kinetic Studio</h3>
+      <p><b>Interactive Web Animations & 3D Physics</b></p>
+      <p>9 self-contained interactive web animations, 3D physics experiments, parallax sliders, and UI components bundled with a live showcase picker.</p>
+      <p><code>TypeScript</code> <code>3D Physics</code> <code>Interactive UI</code></p>
+      <a href="https://github.com/Jagadish-467/Website-Animations"><img src="https://img.shields.io/badge/View_Repo-7aa2f7?style=flat-square&logo=github&logoColor=white" /></a>
     </td>
   </tr>
 </table>
