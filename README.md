@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,50:9d7cd8,100:2ac3de&height=210&section=header&text=Jagadish%20Kumar&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=CS%20Undergrad%20%C2%B7%20Systems%20%26%20Full-Stack%20%C2%B7%20AI%2FML%20%C2%B7%20Quantum%20Computing&descSize=16&descAlignY=62&animation=twinkling" width="100%" />
+  <img src="./assets/hero-banner.svg" width="100%" alt="Jagadish Kumar Banner" />
 </div>
 
 <div align="center">
@@ -160,5 +160,5 @@ philosophy: "Build with curiosity. Engineer with purpose."
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,50:9d7cd8,100:2ac3de&height=110&section=footer&animation=twinkling" width="100%" />
+  <img src="./assets/footer-wave.svg" width="100%" alt="Footer Wave" />
 </div>

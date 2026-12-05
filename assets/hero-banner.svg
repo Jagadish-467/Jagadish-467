@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="100%" height="240">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="50%" stop-color="#161b2e"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#bb9af7" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#2ac3de" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2ac3de" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#7aa2f7" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#9d7cd8" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7dcfff"/>
+      <stop offset="50%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#bb9af7"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#7aa2f7" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="240" rx="14" fill="url(#bgGrad)"/>
+  <rect width="1200" height="240" rx="14" fill="url(#grid)"/>
+
+  <!-- Animated Wave 1 -->
+  <path fill="url(#waveGrad1)">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite"
+      values="M0,165 C220,120 420,210 660,165 C900,120 1050,195 1200,155 L1200,240 L0,240 Z;
+              M0,150 C260,205 460,120 700,175 C940,220 1080,130 1200,170 L1200,240 L0,240 Z;
+              M0,165 C220,120 420,210 660,165 C900,120 1050,195 1200,155 L1200,240 L0,240 Z"/>
+  </path>
+
+  <!-- Animated Wave 2 -->
+  <path fill="url(#waveGrad2)">
+    <animate attributeName="d" dur="11s" repeatCount="indefinite"
+      values="M0,185 C280,220 500,140 760,190 C980,225 1100,160 1200,185 L1200,240 L0,240 Z;
+              M0,195 C240,150 540,225 800,175 C1000,145 1120,210 1200,190 L1200,240 L0,240 Z;
+              M0,185 C280,220 500,140 760,190 C980,225 1100,160 1200,185 L1200,240 L0,240 Z"/>
+  </path>
+
+  <!-- Twinkling particles -->
+  <circle cx="140" cy="55" r="2.2" fill="#7dcfff">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="3.1s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="290" cy="40" r="1.8" fill="#bb9af7">
+    <animate attributeName="opacity" values="0.9;0.2;0.9" dur="4.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="920" cy="48" r="2.4" fill="#7aa2f7">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="2.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1060" cy="70" r="1.8" fill="#2ac3de">
+    <animate attributeName="opacity" values="1;0.2;1" dur="3.7s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Title & Subtitle -->
+  <text x="600" y="106" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="50" font-weight="800" letter-spacing="4" fill="url(#textGrad)">
+    JAGADISH KUMAR
+  </text>
+  <text x="600" y="144" text-anchor="middle" font-family="'Fira Code', monospace, sans-serif" font-size="16" font-weight="500" letter-spacing="1.5" fill="#a9b1d6">
+    CS UNDERGRAD · SYSTEMS &amp; FULL-STACK · AI/ML · QUANTUM COMPUTING
+  </text>
+</svg>
